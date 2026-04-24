@@ -1,0 +1,13 @@
+# clangd / compiledb
+compile_commands.json
+.cache/
+
+# optional: ignore clangd folder anywhere
+**/.cache/
+
+# build artifacts
+*.o
+*.dll
+
+# editor files
+.vscode/
